@@ -4,8 +4,6 @@ from tkinter import *
 import random
 
 
-import utils.transport
-import utils.session
 #A function to determine whose turn it is 
 def NextTurn(row,column):
     global player
